@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-29T09:00:40.326326+00:00",
+  "last_run": "2026-11-29T18:00:19.964557+00:00",
   "seen_news": [
     "eb6d95710cbb4ecb7577fd5caf0bcf8c3814285928e9b3c952016e3d77f03438",
     "e45056e04643184db4bdb4a77ad6d809d9a834421bd35ea2680c239c3496d526",
@@ -514,7 +514,6 @@
     "0x220b49d79df0da37e9df789b4ac00340be75b434153ccbf477f62b162ce5693f"
   ],
   "posted_hashes": [
-    "39edc25f5ef9b6510078a16c65b46e0af03deecf196b3ddd509b4b05e30779fd",
     "c9e2137658f56243ab8535db8335cb24339aecee012762e910d9e8099bdc99e3",
     "257593b47b73da7a13c293d4556a05f50a188a35a968773fb2c4d18e10358bfe",
     "6511695abaafaff060051f9b3a8afdc6f4228489b20fde41be468d3d1afacb19",
@@ -1013,7 +1012,8 @@
     "e8903b4df089d73f05ec62048023f85793a56cca033dc12b1f910d1bb9fd3211",
     "6fe707a33035e890e88605e1d378c3d7aff84aad1b6aea7753439fff1a9cb1d6",
     "343ec2075ff718a73f9a583799d112ba2e74625c664126f2949c7673e26217ea",
-    "b188ee41e2cb30b6558177ca54422ad3f69bdb20197dec7a6c602fdfce33ae64"
+    "b188ee41e2cb30b6558177ca54422ad3f69bdb20197dec7a6c602fdfce33ae64",
+    "56bddfc070b906aaafa2072805b3960b30f7493961b85cd8a593e739b00f6b2f"
   ],
   "seen_whale_tx": [
     "0x85eb3aba4d7fbf90d657564427020911df4b4a3e1eb54cee553555078c9f260b",
@@ -1212,18 +1212,18 @@
     "0x78c150e0ce0de8f1a1d9d6e4f55c645e6bbf44be746da4177c46aadbf52ee258",
     "0x8e6734c33f68ef83ce098f8f65e2a02dd82e14654a92f4bdd2a5a4cf3f48f305"
   ],
-  "last_market_price": 3.548e-06,
-  "last_market_volume": 18942.22,
-  "last_scanned_block": 26519872,
+  "last_market_price": 3.63e-06,
+  "last_market_volume": 22378.25,
+  "last_scanned_block": 26522566,
   "chain_scan": {
-    "at": "2026-11-29T09:00:39+00:00",
-    "blocks": "26517619-26519872",
+    "at": "2026-11-29T18:00:19+00:00",
+    "blocks": "26519873-26522566",
     "complete": true,
-    "logs": 902,
+    "logs": 2286,
     "burns": 0,
-    "whales": 3,
+    "whales": 0,
     "rpc_ok": {
-      "ethereum-rpc.publicnode.com": 24
+      "ethereum-rpc.publicnode.com": 28
     },
     "rpc_errors": {}
   }
