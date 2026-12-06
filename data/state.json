@@ -1,8 +1,6 @@
 {
-  "last_run": "2026-12-05T20:58:35.466872+00:00",
+  "last_run": "2026-12-06T02:01:38.749108+00:00",
   "seen_news": [
-    "d8e5a264b32ba8e277c60bbde049a2d46ba29a3666f17b1a27c493c9f425d0f7",
-    "53affb7c5dbc214c2e5c7cf374044484f994d39947282bfd9c07633cdc560c73",
     "706938c1c8b1efcf92ec6c9765f16713d8e9a2e01ede440e0bd281495fa8f5bb",
     "54482bdb52d2c081d9b3eb7010fbd9f372dc3c94b6fd4fa7474f143c17f33e59",
     "bad0d4623cddbfa097cb0dbd56180fd03c01b4bbd628d1caf34c85fc56612486",
@@ -500,7 +498,9 @@
     "4555bef69f231c86e7f0b3a3a0a82dda40e0f7f1f39d6dfc1590156bb3676b60",
     "61152d03f5aa7057c0b12df76014a3ade14ba09c08f90dc56d10db05626f78cc",
     "58c685eff6f0d66a3b24208a95f191b69145717c7ed8239cea132b01f2d850c5",
-    "71c4c97eaba2ebc40cacf1132b463a825c2fcdc9fb9dfef30acf1863c64c9dd8"
+    "71c4c97eaba2ebc40cacf1132b463a825c2fcdc9fb9dfef30acf1863c64c9dd8",
+    "0ba8cc1f0a2a0c18c7241635f9675eb2696c777aa35c506aa6b4cf9ecdf39840",
+    "862e15723979a2ede544cdc6c7501c1aebeecae5f3d852dad8903145523be142"
   ],
   "seen_burn_tx": [
     "0xfc41d7a26c082153aae4cecefea985081468bdbbde17739edd9b8f94d754f7e9",
@@ -515,8 +515,6 @@
     "0xb158270846a6b8990ca42bbc9be05133143a775a0180db5ece1fd910bc5a857f"
   ],
   "posted_hashes": [
-    "4e15758651d1f948e23619d83edbaddb64e40c9ce5ed82ba1ca7a8db44a83444",
-    "904df01de39ab4a2744c3ede341e115923f9c892b90b08879e36a2b0f28fd412",
     "bda984e7b30f8e4cf6f901c8e63a57ed28fddc898cc4d0b688ad96e0f0a15b2b",
     "2dfc42f36ab0d9721b997cc2e40cb4caa16ff25109ce31d40bc23cf14184f3ec",
     "084b3a9039050c03829b156614643ec4e0db94db24bd3327a4aed65d921115bf",
@@ -1014,7 +1012,9 @@
     "7215f192554f2d50829595841947777a17d7f5ea1f9b8d4ca30be09ff68375e6",
     "9fed18128f740bffcfce0a79915cdd190fcd9cac4f050c2ce4cefbbd97d94277",
     "91a6d0d2d54ba807bcf3c9b54a03623d236291c23d4658057082dfc676b4eb2b",
-    "2a3795a405eacab9b7c5354e8006f235fe02c369c08c9febf5116252c033dc1a"
+    "2a3795a405eacab9b7c5354e8006f235fe02c369c08c9febf5116252c033dc1a",
+    "a96cd31722d2721741dd70e0971f8b5a4b7e651a494d10b57b9eaf99131289b7",
+    "e5a26697f28f301f1defa9ce8b12798ff51f703e6861f1a46b096f195f5dc0f6"
   ],
   "seen_whale_tx": [
     "0x85eb3aba4d7fbf90d657564427020911df4b4a3e1eb54cee553555078c9f260b",
@@ -1224,18 +1224,18 @@
     "0x53f9c9748bbde15542f6a8809a3437185e3f0ee01dc63d0838da2e6b4f41c6db",
     "0x8a095bd14b4887df770dd410bb51798ee55f2cb89af0246f53fdd57ba29e9b4e"
   ],
-  "last_market_price": 2.954e-06,
-  "last_market_volume": 169642.45,
-  "last_scanned_block": 26566516,
+  "last_market_price": 3.025e-06,
+  "last_market_volume": 111035.89,
+  "last_scanned_block": 26568027,
   "chain_scan": {
-    "at": "2026-12-05T20:58:34+00:00",
-    "blocks": "26564047-26566516",
+    "at": "2026-12-06T02:01:37+00:00",
+    "blocks": "26566517-26568027",
     "complete": true,
-    "logs": 2604,
+    "logs": 1224,
     "burns": 0,
-    "whales": 8,
+    "whales": 0,
     "rpc_ok": {
-      "ethereum-rpc.publicnode.com": 26
+      "ethereum-rpc.publicnode.com": 17
     },
     "rpc_errors": {}
   }
