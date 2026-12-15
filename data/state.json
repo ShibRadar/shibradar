@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-14T21:46:30.320048+00:00",
+  "last_run": "2026-12-15T15:49:11.885093+00:00",
   "seen_news": [
     "2fc49bdb83a6f7f0312e8d81c515c2ad73187e995907785ba0ef1567e47b70b2",
     "374bd1dbbd03b55e7be4612478febb8b2fd29ede47ab6db7a12c0f7cec96ec33",
@@ -516,8 +516,6 @@
     "0x874e21275795368a2305699fa968642149f4fc0e02dcf70428ad9284a911d763"
   ],
   "posted_hashes": [
-    "fab13d9cde18cc9c1653e677b13156302f72e37eb827f0d7a232b09474ec589e",
-    "814be4c81c0dc568a2ec00c5fae8a350f4aa3b84c54efb6fdd029f780343abce",
     "8fc86e4304c065da687c846219e9b94dbd38c240ec3f90ee463b356d20f09ccc",
     "7c28730d4b759b564c4ea59675f2a694549b73fa48c0a2da042780f0b1dc7567",
     "1219f613648355e5aa2c0aba0b37443bf1c6b5862fb378177ceff0f1cfdb29d6",
@@ -1015,7 +1013,9 @@
     "872884f82495fbbc092154e19265f54e4cb5b95b2e2e56ffc2e7b5bd5369c854",
     "1994555a5811cb6d61926ee47b4d0dcf2a1bca8c46e76ebbbc679a0e632f68b9",
     "413f32fbd4af00b467560ee6f578a6a64514fbc556dda3f4def3cf72cd3da6e5",
-    "24d634570c139ef0aac12f24aebfaff1fd55928d42121669f80f274b73c84f8c"
+    "24d634570c139ef0aac12f24aebfaff1fd55928d42121669f80f274b73c84f8c",
+    "472608316a2c0fa685e3b98e853218c237ac8174f1157fe9cd9036c4d61f8599",
+    "785bc987c789cf77423627b906d50a9a6fbfae132bde88264d4a84e0ae66270c"
   ],
   "seen_whale_tx": [
     "0x85eb3aba4d7fbf90d657564427020911df4b4a3e1eb54cee553555078c9f260b",
@@ -1240,18 +1240,19 @@
     "0x908479e6d90de53bc6e2d5dd2aabd46eef03c5e06734b4a060e4c4c42336a448",
     "0x359272a78820bbe3db5991c6e0e576d6b59be052818763b4d43e1e35c56e1959",
     "0x13c2345f021508687268df726871767fdc2bf312dd23d926a25d7d70f40dbcdc",
-    "0x5d00a4d9e640d93f1fa332af92549fa41d7ea4bcbab64abe5d32c9f87cead37d"
+    "0x5d00a4d9e640d93f1fa332af92549fa41d7ea4bcbab64abe5d32c9f87cead37d",
+    "0xe83ae69ea858fba43ae1a2421fcf8305de7bbb99cd08e5434b85bbd5551456ce"
   ],
-  "last_market_price": 3.292e-06,
-  "last_market_volume": 40105.96,
-  "last_scanned_block": 26631296,
+  "last_market_price": 3.164e-06,
+  "last_market_volume": 49097.39,
+  "last_scanned_block": 26636700,
   "chain_scan": {
-    "at": "2026-12-14T21:46:29+00:00",
-    "blocks": "26628296-26631296",
+    "at": "2026-12-15T15:49:10+00:00",
+    "blocks": "26633700-26636700",
     "complete": true,
-    "logs": 2261,
+    "logs": 1820,
     "burns": 0,
-    "whales": 6,
+    "whales": 2,
     "rpc_ok": {
       "ethereum-rpc.publicnode.com": 32
     },
