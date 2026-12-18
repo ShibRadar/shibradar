@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T19:05:18.428891+00:00",
+  "last_run": "2026-12-18T22:55:27.979849+00:00",
   "seen_news": [
     "09a149319015c58c108f21296cac10f8209d7a5f3ed55873943d379ca9c98105",
     "1274bcd41ede1e68123ae425e502c21f51fa1edbe9dddc148e2c4e2cf391792e",
@@ -517,7 +517,6 @@
     "0x6b9cc44409e963274a99ac02cd1ce84ae80acd1a4f4981e5be0be403e9e0fb96"
   ],
   "posted_hashes": [
-    "40fd969daac151e2c28acfec2b3060f575c19e6f8d07b704d9e2637502c4c56f",
     "a3a2049c59a591ab993886f1f1568dec360f01ac2ce1daa771b26b8d0103e4b5",
     "615bb01c9a5242bda432b63e73e99dcb0bd0f6ca08b2cbfe8839382478ea9041",
     "02015f58019cf635302fdd5d03ab4d4f8c28e8b74e6b70f5f1d31b9855938959",
@@ -1016,7 +1015,8 @@
     "35f2e138c2b49ee27792109fd8956eeee2fb331bc2d583990c68a42c7e441f23",
     "22e6e77b5490691ab61b362b03b790a4cbbd389068a1a70dfb81d9c5409056ad",
     "bb4af8369f7b98475491b9529b0627300c58cb2173931efd0ddd119af5b7c7f8",
-    "5c31ea85058f3c3357d112822d14c54d20bbc9f0c3ca504f6618e089dc894719"
+    "5c31ea85058f3c3357d112822d14c54d20bbc9f0c3ca504f6618e089dc894719",
+    "5d56cc3bc13f40d13034fadc980118962d8dd41f6023a9980dacf2abbfdf5cfe"
   ],
   "seen_whale_tx": [
     "0x85eb3aba4d7fbf90d657564427020911df4b4a3e1eb54cee553555078c9f260b",
@@ -1253,18 +1253,18 @@
     "0x24d90ecff8603e7bfabf1f77b9b215312d89a9a8767ccf425de3ebc7261446be",
     "0xf160b5a1e1a1d2c744974be0b6273049166463f377dbf22b4314d37c9c1b82a8"
   ],
-  "last_market_price": 3.178e-06,
-  "last_market_volume": 58642.71,
-  "last_scanned_block": 26659209,
+  "last_market_price": 3.243e-06,
+  "last_market_volume": 53442.0,
+  "last_scanned_block": 26660355,
   "chain_scan": {
-    "at": "2026-12-18T19:05:17+00:00",
-    "blocks": "26657729-26659209",
+    "at": "2026-12-18T22:55:27+00:00",
+    "blocks": "26659210-26660355",
     "complete": true,
-    "logs": 927,
-    "burns": 1,
-    "whales": 2,
+    "logs": 728,
+    "burns": 0,
+    "whales": 0,
     "rpc_ok": {
-      "ethereum-rpc.publicnode.com": 16
+      "ethereum-rpc.publicnode.com": 13
     },
     "rpc_errors": {}
   }
