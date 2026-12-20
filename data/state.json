@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-19T23:37:04.284689+00:00",
+  "last_run": "2026-12-20T02:31:26.685403+00:00",
   "seen_news": [
     "736906b01ec6b0f04ad2a69727c38095fe5f0e4adc0b5b9cc22ece2810802a8c",
     "67a759778efcd6f579a11f7c2e0e2f93b94df8dd52064cc59a419a31d5810cac",
@@ -1259,12 +1259,12 @@
   ],
   "last_market_price": 3.326e-06,
   "last_market_volume": 54099.94,
-  "last_scanned_block": 26667742,
+  "last_scanned_block": 26668610,
   "chain_scan": {
-    "at": "2026-12-19T23:37:03+00:00",
-    "blocks": "26666851-26667742",
+    "at": "2026-12-20T02:31:25+00:00",
+    "blocks": "26667743-26668610",
     "complete": true,
-    "logs": 459,
+    "logs": 360,
     "burns": 0,
     "whales": 0,
     "rpc_ok": {
