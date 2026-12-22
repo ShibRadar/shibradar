@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-22T04:01:39.424430+00:00",
+  "last_run": "2026-12-22T11:51:53.059226+00:00",
   "seen_news": [
     "61f30d0ff5dde1252f803bb18572ac306dc8ce98fc000db337e10062195ce3c0",
     "deaa8c3ed9415fa90930f9090ce0a1f8b0e40dd714fcccf348d9d4fa5f974bd1",
@@ -522,7 +522,6 @@
     "0x776c2cfd41e01c68c512cddfedfa4625cc104086bbb91bc25ea551bd1d9cc69f"
   ],
   "posted_hashes": [
-    "e3592d9a246b1c0e51edc3ab5b7381e1877f845f03132ca3bd38f9d488ad7ce1",
     "947af933090354491c3fb3c19f8cb06819778c0328c7d3165b3208c12890a157",
     "cebefdaa1cbd73ff044a67538f6b8e4d2cee10c9c3c4ee73a53b51a0ac919163",
     "1351cefbcc7c3bfb498b5ad1001913e6fa005227bae48849e4dc4e3deae8b48b",
@@ -1021,7 +1020,8 @@
     "e83f94f874681295c44f87420d914bf3f7911aeabdb82080daee466d61abd092",
     "83eaccae7fd03db9a2e7a81a779db03050c59e15c5e65db0910b4b4ba8fceece",
     "90ab667b545bc7c6ecb559f2a04ffd3da1c8d043a21cdd504f87df636e3ee4e1",
-    "b547b3f2586886df028ae1d222457de256911b00a4aa0d4c38872268da7fa092"
+    "b547b3f2586886df028ae1d222457de256911b00a4aa0d4c38872268da7fa092",
+    "5e5f845debd5aeab591adbf61b4a47d10e926fb384ffc93b0ff0e882de03df18"
   ],
   "seen_whale_tx": [
     "0x85eb3aba4d7fbf90d657564427020911df4b4a3e1eb54cee553555078c9f260b",
@@ -1266,20 +1266,21 @@
     "0x1e37fb39bb4ade0e2679ec526c99930eccd44c983fa61164601a3f830826688b",
     "0xfa3f7031334b384a308f3b6e8dae4e334ccffd2dab1dd50ba8875ff6bbc99293",
     "0x204193837892073021399d6440cea4944374794cddefce628aadb48ad89ad846",
-    "0xbc966361c85c2bcba5a6721afbeb5fdaf589ce6fa3be2b0271c9daacad452433"
+    "0xbc966361c85c2bcba5a6721afbeb5fdaf589ce6fa3be2b0271c9daacad452433",
+    "0x6300a4b2e52c0bac5ab14b4f00ccfac161ff1c5f87139ee16e51f6d839dd4e26"
   ],
   "last_market_price": 3.157e-06,
   "last_market_volume": 45785.04,
-  "last_scanned_block": 26683409,
+  "last_scanned_block": 26685753,
   "chain_scan": {
-    "at": "2026-12-22T04:01:38+00:00",
-    "blocks": "26682045-26683409",
+    "at": "2026-12-22T11:51:52+00:00",
+    "blocks": "26683410-26685753",
     "complete": true,
-    "logs": 695,
+    "logs": 1220,
     "burns": 0,
-    "whales": 2,
+    "whales": 4,
     "rpc_ok": {
-      "ethereum-rpc.publicnode.com": 15
+      "ethereum-rpc.publicnode.com": 25
     },
     "rpc_errors": {}
   }
