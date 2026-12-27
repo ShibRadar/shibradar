@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-26T22:15:43.428370+00:00",
+  "last_run": "2026-12-27T01:44:00.521965+00:00",
   "seen_news": [
     "52c8b5b99bfb9c88f0e687aead3d7e9250fe312c4995f84d57032f38b032b1c0",
     "2d2bd9071417546afda3bc1108cae8b78fc4c30026f6f31e0682fdfff60785f6",
@@ -1285,16 +1285,16 @@
   ],
   "last_market_price": 3.187e-06,
   "last_market_volume": 33414.71,
-  "last_scanned_block": 26717433,
+  "last_scanned_block": 26718466,
   "chain_scan": {
-    "at": "2026-12-26T22:15:42+00:00",
-    "blocks": "26716315-26717433",
+    "at": "2026-12-27T01:43:59+00:00",
+    "blocks": "26717434-26718466",
     "complete": true,
-    "logs": 2026,
+    "logs": 646,
     "burns": 0,
     "whales": 0,
     "rpc_ok": {
-      "ethereum-rpc.publicnode.com": 13
+      "ethereum-rpc.publicnode.com": 12
     },
     "rpc_errors": {}
   }
