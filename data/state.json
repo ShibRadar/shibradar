@@ -1,8 +1,6 @@
 {
-  "last_run": "2026-12-29T19:17:19.223044+00:00",
+  "last_run": "2026-12-30T00:51:59.223244+00:00",
   "seen_news": [
-    "8c040d20f5ebe806f3a7eb15ba0df129ba311c09762533fa81db456e64b87f2d",
-    "c42e15c67e2c76908bfe7964b80cfb4ad9b6add3a4b511ada6bd99132a119bc5",
     "f68181896d5a728f190f46fb3e8b316633c99e132b5ee0bd4592576d5be73435",
     "f2f447e780496ae4cf801bd7f918e0564e5b25823af4b2e3c0f096bb486f4c18",
     "8a25b83c8372036bf0e2d6200ed94748d1a6cc41a3aef2b060554039a0243e91",
@@ -500,7 +498,9 @@
     "eb62e866d9246259605f21f02934fe376c7b162b36f08554209c956c4a723be8",
     "d3c6bde4a1265e1d4d4b53783440a47137516d57bdee0f5b60144677fb539563",
     "6e721064aa400b98cdefda2328f7372c7b32632a52102a2ad86d3ef4e6e56e7e",
-    "44579a192d7fb091d2b9e360aae837765b9a996f7c411ac1eff11d91a9f54787"
+    "44579a192d7fb091d2b9e360aae837765b9a996f7c411ac1eff11d91a9f54787",
+    "65cbecec9f830c82fc634d5fc0a7151281d82a64adff04b35336d194a363ef8f",
+    "ff3bc8846c4a2a4aa8ad784ed1dc7cadc14fdeca7ee7111fc0e9885860d32ad0"
   ],
   "seen_burn_tx": [
     "0xfc41d7a26c082153aae4cecefea985081468bdbbde17739edd9b8f94d754f7e9",
@@ -524,7 +524,6 @@
     "0x468fc6fbf43d4d8e6e2fc373aa136f8fd2eda341d28dacbf8beb477607e588b5"
   ],
   "posted_hashes": [
-    "5e4c66fddea92d140f58c98818bf5d25a6934a22cb49bb045959e18a034b9f11",
     "7a07dc1d4afce4d2e2b7ecdc4742cd01bff6c8191ac5182277ae2ea5e5594af7",
     "3ff25baab464a784175307709e1f9f5715c960b7cca915539d8d2299460d08dc",
     "9c85b5485f447eaa88f0cb47cae3e1f219ec0fcf0a70c4dd2357d6211f7bc277",
@@ -1023,7 +1022,8 @@
     "b2453e6fa78fdd85330110d20216fd286f20f38412d46ab60af44f848239a62b",
     "26b2c9490f49681b2c5cd6e3de74f7c87d74877c99f1cf207a44a4e0dc3c4d91",
     "55de8b9bbe5da1e8b46c9faace206f9e56334276dd26f268c1e83dac8839a93d",
-    "e037a51905f2603f516ecdb7edb97083cc1f093ddefdbeec568a1eeaae49a902"
+    "e037a51905f2603f516ecdb7edb97083cc1f093ddefdbeec568a1eeaae49a902",
+    "216b105329f682842822b78ca08716fe347c23f7002168150e10a2de9474a3f3"
   ],
   "seen_whale_tx": [
     "0x85eb3aba4d7fbf90d657564427020911df4b4a3e1eb54cee553555078c9f260b",
@@ -1292,16 +1292,16 @@
   ],
   "last_market_price": 3.076e-06,
   "last_market_volume": 36591.3,
-  "last_scanned_block": 26737996,
+  "last_scanned_block": 26739656,
   "chain_scan": {
-    "at": "2026-12-29T19:17:18+00:00",
-    "blocks": "26735764-26737996",
+    "at": "2026-12-30T00:51:58+00:00",
+    "blocks": "26737997-26739656",
     "complete": true,
-    "logs": 1497,
+    "logs": 950,
     "burns": 0,
-    "whales": 9,
+    "whales": 0,
     "rpc_ok": {
-      "ethereum-rpc.publicnode.com": 24
+      "ethereum-rpc.publicnode.com": 18
     },
     "rpc_errors": {}
   }
